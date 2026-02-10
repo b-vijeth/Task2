@@ -1,3 +1,7 @@
 Hii I am Vijeth
 From Namakkal
+<<<<<<< HEAD
 with 8.47 CGPA
+=======
+Studying in KEC
+>>>>>>> master
